@@ -1,0 +1,22 @@
+﻿Time,Model,Indicator (越低越好),Hourly_MAPE (70%),Peak_MAPE (20%),Holiday_MAPE (10%),Parameters,Note
+2025-12-24 10:37:02,XGB_PostProc,8.1925,9.1628,3.9632,9.8588,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.0, 'holiday_disc': 1.0}",Score 8.19
+2025-12-24 10:38:00,XGB_PostProc,8.2075,9.1148,4.2743,9.723,"{'lr': 0.03, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.0, 'holiday_disc': 1.0}",Score 8.21
+2025-12-24 10:39:03,XGB_PostProc,8.2805,9.1904,4.2662,9.9404,"{'lr': 0.008, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.0, 'holiday_disc': 1.0}",Score 8.28
+2025-12-24 10:39:49,XGB_PostProc,8.7989,9.6764,4.2865,11.6811,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.05, 'holiday_disc': 1.0}",Score 8.80
+2025-12-24 10:41:09,XGB_PostProc,9.2524,9.9795,4.3756,13.9161,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.05, 'holiday_disc': 0.85}",Score 9.25
+2025-12-24 10:42:44,XGB_PostProc,10.6207,11.1482,6.0181,16.134,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.1, 'holiday_disc': 0.8}",Score 10.62
+2025-12-24 10:46:05,XGB_PostProc,10.2974,10.8797,6.3313,14.154,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.1, 'holiday_disc': 1.0}",Score 10.30
+2025-12-24 10:46:57,XGB_PostProc,8.4151,9.355,3.9369,10.7919,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 1.0}",Score 8.42
+2025-12-24 10:47:57,XGB_PostProc,8.2334,9.2575,3.7291,10.0733,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 0.98}",Score 8.23
+2025-12-24 10:48:56,XGB_PostProc,8.5169,9.432,3.8923,11.3602,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 0.9}",Score 8.52
+2025-12-24 10:49:43,XGB_PostProc,8.1623,9.2268,3.5944,9.8466,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 0.95}",Score 8.16
+2025-12-24 10:50:35,XGB_PostProc,8.2474,9.2744,3.678,10.1975,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 0.93}",Score 8.25
+2025-12-24 10:51:10,XGB_PostProc,8.1949,9.2447,3.6283,9.9789,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.03, 'holiday_disc': 0.94}",Score 8.19
+2025-12-24 10:54:10,XGB_PostProc,8.1316,9.1685,3.6534,9.8296,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.13
+2025-12-24 10:55:15,XGB_PostProc,8.1615,9.1569,3.8139,9.8888,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 3, 'peak_mul': 1.01, 'holiday_disc': 0.95}",Score 8.16
+2025-12-24 10:58:47,XGB_PostProc,8.1824,9.1472,3.8171,10.16,"{'lr': 0.01, 'est': 5000, 'depth': 5, 'min_child': 3, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.18
+2025-12-24 10:59:30,XGB_PostProc,8.155,9.1489,3.7543,9.9985,"{'lr': 0.01, 'est': 5000, 'depth': 6, 'min_child': 3, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.15
+2025-12-24 11:00:07,XGB_PostProc,8.2805,9.2185,4.2575,9.7598,"{'lr': 0.01, 'est': 5000, 'depth': 9, 'min_child': 3, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.28
+2025-12-24 11:01:17,XGB_PostProc,8.119,9.1071,3.8393,9.7614,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 5, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.12
+2025-12-24 11:02:10,XGB_PostProc,8.122,9.0864,3.9837,9.6478,"{'lr': 0.01, 'est': 5000, 'depth': 7, 'min_child': 7, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.12
+2025-12-24 11:03:19,XGB_PostProc,8.0894,9.1062,3.7373,9.6766,"{'lr': 0.005, 'est': 8000, 'depth': 7, 'min_child': 5, 'peak_mul': 1.02, 'holiday_disc': 0.95}",Score 8.09
